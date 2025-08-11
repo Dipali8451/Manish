@@ -1,0 +1,250 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-size: cover;
+  background-position: center;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 15px 50px;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1500;
+}
+
+.navbar h1 {
+  font-size: 30px;
+  font-weight: bold;
+  color: #fdd835;
+}
+
+.checkbtn {
+  font-size: 24px;
+  cursor: pointer;
+  display: none;
+  color: #fff;
+}
+
+.navbar .list {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar .list li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.navbar .list li a:hover {
+  color: #fdd835;
+  text-decoration: underline;
+}
+
+/* Hero Section */
+.hero-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 30px;
+  gap: 40px;
+  flex-wrap: wrap;
+  float: right;
+}
+
+.text-block h2 {
+  font-size: 36px;
+  color: #f06292;
+}
+
+.text-block h4 {
+  font-size: 20px;
+  color: #555;
+  margin-top: 10px;
+}
+
+#herobtn .gallarydiv {
+  margin-top: 20px;
+}
+
+.gallary {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #f06292;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  margin-right: 10px;
+  transition: 0.3s ease;
+}
+
+.gallary:hover {
+  background: #ec407a;
+}
+
+/* Image */
+.image-block img {
+  position: relative;
+  top: -200px;
+  float: right;
+  max-width: 20%;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+/* About Section */
+.section-title {
+  font-size: 32px;
+  text-align: center;
+  margin-top: 50px;
+  color: #4a148c;
+  position: relative;
+}
+
+.inline-card-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  width: 500px;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h5 {
+  color: #880e4f;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.card pre {
+  white-space: pre-wrap;
+  color: #444;
+}
+
+/* Shayari Cards */
+.shayari-card {
+  background: rgba(255, 255, 255, 0.8);
+  margin: 10px;
+  padding: 15px 20px;
+  border-left: 4px solid #f06292;
+  border-radius: 10px;
+  width: 250px;
+  display: inline-block;
+  vertical-align: top;
+  font-family: 'Georgia', serif;
+  color: #333;
+  transition: transform 0.3s ease;
+}
+
+.shayari-card:hover {
+  transform: scale(1.05);
+  background: #fff3e0;
+}
+
+/* Footer */
+.footer {
+  background-color: #2c2c2c;
+  color: white;
+  padding: 40px 20px 20px;
+  margin-top: 50px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-section h3 {
+  color: #fdd835;
+  margin-bottom: 15px;
+}
+
+.social-icons a {
+  color: white;
+  margin-right: 15px;
+  font-size: 22px;
+  transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #f06292;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.footer-bottom i {
+  color: #f06292;
+  margin: 0 3px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navbar .list {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    background: rgba(0,0,0,0.9);
+    padding: 20px;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 200px;
+  }
+
+  #check:checked ~ .list {
+    display: flex;
+  }
+
+  .checkbtn {
+    display: block;
+  }
+
+  .inline-card-group {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .shayari-card {
+    width: 90%;
+  }
+}
